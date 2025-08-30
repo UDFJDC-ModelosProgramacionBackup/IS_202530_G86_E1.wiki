@@ -1,3 +1,3 @@
 # Wiki Equipo 1
 
-## [Propuestas individuales proyecto curso](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1.wiki.git)
+## 1. [Propuestas individuales proyecto curso](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Propuestas-individuales-proyecto-curso-(presentaciones)#propuestas-individuales-proyecto-curso-presentaciones)
