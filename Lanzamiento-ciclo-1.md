@@ -1,6 +1,6 @@
 
-# Lanzamiento ciclo 1
-## Integrantes
+
+# Integrantes
 
 |Apellido| Nombre | Usuario UD | Usuario github|
 |---|---|---|---|
