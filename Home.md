@@ -1,4 +1,5 @@
 # Wiki Equipo 1
 
 ## 1. [Propuestas individuales proyecto curso](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Propuestas-individuales-proyecto-curso-(presentaciones))
-## 2. [Lanzamiento ciclo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Lanzamiento-ciclo-1)
+## 2. [Propuesta consolidada proyecto](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Propuesta-consolidada-proyecto)
+## 3. [Lanzamiento ciclo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Lanzamiento-ciclo-1)
