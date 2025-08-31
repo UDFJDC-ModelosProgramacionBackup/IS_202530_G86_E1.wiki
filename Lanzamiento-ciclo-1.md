@@ -26,6 +26,10 @@ Métrica: Porcentaje de entregables que cumplen estándares  (meta ≥ 85%).
 
 Métrica: Número de conflictos no resueltos en reuniones (meta: 0).
 
+7. Revisión de equipo: Todo entregable debe ser revisado por al menos un compañero antes de ser enviado.
+
+Métrica: Porcentaje de entregables revisados por pares (meta: 100%).
+
 
 
 # Integrantes
@@ -33,4 +37,5 @@ Métrica: Número de conflictos no resueltos en reuniones (meta: 0).
 |Apellido| Nombre | Usuario UD | Usuario github|
 |---|---|---|---|
 | Barriga Gámez |Carlos Alberto | cabarrigag@udistrital.edu.co | CarlosBarG |
+
 
