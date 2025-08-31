@@ -11,4 +11,4 @@
 ### Link presentación: https://www.canva.com/design/DAGxq_6xNEk/3_5Yz0t8fF_3w4pueJ0sTg/edit?utm_content=DAGxq_6xNEk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ## Andres Nicolas Mendoza Silva-20222020152
-### Link presentación: 
+### Link presentación: https://www.canva.com/design/DAGxrqrP-nw/wUY-Aqo7QDZwbNUBkcWSTA/edit?utm_content=DAGxrqrP-nw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton 
