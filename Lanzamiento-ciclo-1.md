@@ -1,6 +1,7 @@
 
 
 # Nombre de la aplicación: Investigación UD
+# Nombre del líder: Carlos Alberto Barriga Gámez
 # Reglas de funcionamiento:
 1. Compromiso con los trabajos asignados: Cada integrante es responsable de cumplir con las tareas en los tiempos acordados.
 
