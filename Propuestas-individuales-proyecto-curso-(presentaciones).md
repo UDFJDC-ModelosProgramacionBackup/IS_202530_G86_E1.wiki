@@ -7,4 +7,7 @@
 ## Giovanni Alexander Vargas Castañeda-20231020036
 ### Link presentación: https://www.canva.com/design/DAGxlHRJ_Tw/mxU3gNmw_-AVheaQi6F9Vw/edit?utm_content=DAGxlHRJ_Tw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
+## Camilo Blanco-20222020069
+### Link presentación: https://www.canva.com/design/DAGxq_6xNEk/3_5Yz0t8fF_3w4pueJ0sTg/edit?utm_content=DAGxq_6xNEk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 
