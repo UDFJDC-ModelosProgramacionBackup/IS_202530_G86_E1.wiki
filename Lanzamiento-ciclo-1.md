@@ -4,4 +4,4 @@
 
 |Apellido| Nombre | Usuario UD | Usuario github|
 |---|---|---|---|
-| Barriga Gámez |Carlos Alberto | . | CarlosBarG |
+| Barriga Gámez |Carlos Alberto | cabarrigag@udistrital.edu.co | CarlosBarG |
