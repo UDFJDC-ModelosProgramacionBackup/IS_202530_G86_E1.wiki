@@ -38,7 +38,7 @@ Métrica: Porcentaje de entregables revisados por pares (meta: 100%).
 |Apellido| Nombre | Usuario UD | Usuario github|
 |---|---|---|---|
 | Barriga Gámez |Carlos Alberto | cabarrigag@udistrital.edu.co | CarlosBarG |
-| Gomez Blanco |Johan Camilo| jcgomezb@udistrital.edu.co| - |
+| Gomez Blanco |Johan Camilo| jcgomezb@udistrital.edu.co| JohanCamiloGomezBlanco |
 | Mendoza Silva |Andrés Nicolás| anmendozas@udistrital.edu.co| Nicolasms2107 |
 | Sanchez Aguilar |Mauricio | mausancheza@udistrital.edu.co| MauricioS98|
 | Vargas Castañeda | Giovanni Alexander | giavargasc@udistrital.edu.co| Alex012505 |
