@@ -31,6 +31,34 @@ Métrica: Número de conflictos no resueltos en reuniones (meta: 0).
 
 Métrica: Porcentaje de entregables revisados por pares (meta: 100%).
 
+8. Proactividad en la resolución de problemas: Cada integrante buscará alternativas y soluciones antes de escalar un problema al equipo.
+
+
+9. Gestión del tiempo personal y del equipo: Se espera que cada miembro organice sus tiempos de trabajo para evitar retrasos que afecten al grupo.
+
+
+10. Documentación de avances:
+Todo avance relevante debe quedar registrado en un repositorio común.
+
+Métrica: Porcentaje de actividades con registro/documentación (meta ≥ 90%).
+
+11. Aprendizaje compartido: Los miembros se comprometen a compartir conocimientos útiles adquiridos durante el desarrollo del proyecto.
+
+Métrica: Número de sesiones de retroalimentación realizadas (meta: al menos 1 por integrante durante el proyecto).
+
+12. Adaptabilidad al cambio: El equipo debe estar dispuesto a ajustar el plan de trabajo cuando se presenten imprevistos.
+
+
+13. Distribución equitativa de tareas: Las responsabilidades deben asignarse de manera balanceada para evitar sobrecarga en algunos miembros.
+
+Métrica: Diferencia máxima en la carga de trabajo entre integrantes (meta ≤ 15%).
+
+14. Innovación y creatividad: El equipo incentivará la generación de ideas innovadoras para mejorar resultados.
+
+
+15. Evaluación y retroalimentación continua: Se realizarán evaluaciones periódicas del desempeño individual y colectivo con retroalimentación constructiva.
+Métrica: Número de evaluaciones de equipo realizadas (meta: mínimo 1 por mes)
+
 
 
 # Integrantes
