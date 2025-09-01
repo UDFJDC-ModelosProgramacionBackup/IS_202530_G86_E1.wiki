@@ -41,6 +41,6 @@ Métrica: Porcentaje de entregables revisados por pares (meta: 100%).
 | Gomez Blanco |Johan Camilo| jcgomezb@udistrital.edu.co| - |
 | Mendoza Silva |Andrés Nicolás| anmendozas@udistrital.edu.co| Nicolasms2107 |
 | Sanchez Aguilar |Mauricio | mausancheza@udistrital.edu.co| - |
-| Vargas Castañeda | Giovanni Alexander | giavargasc@udistrital.edu.co| - |
+| Vargas Castañeda | Giovanni Alexander | giavargasc@udistrital.edu.co| Alex012505 |
 
 
