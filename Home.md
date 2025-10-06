@@ -4,3 +4,4 @@
 ## 2. [Propuesta consolidada proyecto (video)](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Propuesta-consolidada-proyecto)
 ## 3. [Lanzamiento ciclo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Lanzamiento-ciclo-1)
 ## 4. [PMP Equipo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/PMP-Equipo-1)
+## 5. [SRS Equipo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/SRS-Equipo-1)
