@@ -6,3 +6,4 @@
 ## 4. [PMP Equipo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/PMP-Equipo-1)
 ## 5. [SRS Equipo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/SRS-Equipo-1)
 ## 6. [Estimación puntos de función](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Estimaci%C3%B3n-puntos-de-funci%C3%B3n)
+## 7. [Documento retrospectiva](url)
