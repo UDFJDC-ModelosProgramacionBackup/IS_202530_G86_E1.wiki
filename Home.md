@@ -7,3 +7,4 @@
 ## 5. [SRS Equipo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/SRS-Equipo-1)
 ## 6. [Estimación puntos de función](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E1/wiki/Estimaci%C3%B3n-puntos-de-funci%C3%B3n)
 ## 7. [Documento retrospectiva](https://docs.google.com/document/d/1mhZ83lvyfttAt-4S0nFqEGHsTaxEhBgG5F2ApwGcWa4/edit?usp=sharing)
+## 7. [SDD Equipo 1](https://docs.google.com/document/d/1kwFBySktVA3CUHEsOyd5Ys7K8a4iRpwV/edit?usp=sharing&ouid=115626651616704719239&rtpof=true&sd=true)
