@@ -11,3 +11,4 @@
 ## 9. [Propuesta consolidada diagrama de clase](https://docs.google.com/document/d/1wN-PEsE-JZTo_V99SG74E8mu-JpGjCRVJVFADVPRXh0/edit?usp=sharing)
 ## 10. [SDD Equipo 1](https://docs.google.com/document/d/1kwFBySktVA3CUHEsOyd5Ys7K8a4iRpwV/edit?usp=sharing&ouid=115626651616704719239&rtpof=true&sd=true)
 ## 11. [Plan gestión de riesgos](https://docs.google.com/document/d/1LFS1kipIoMjrHM31dXkqujtoN2_9R6e0f8XmngtMG0o/edit?usp=sharing)
+## 12. [Presentación final proyecto](https://youtu.be/EDV0mSa4wac?si=BmcMgxkOOOlT-lQd)
